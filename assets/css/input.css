@@ -1,0 +1,47 @@
+/* ==========================================================================
+   Vesper: Tailwind CSS v4 entry file
+   Build:  npm run build   (or npm run dev while editing)
+   ========================================================================== */
+@import "tailwindcss";
+@import "../../node_modules/preline/variants.css";   /* Preline state variants (hs-collapse-open:, hs-tab-active: ...) */
+@source "../../node_modules/preline/dist/*.js";
+
+/* ---- Design tokens ------------------------------------------------------ */
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Syne", ui-sans-serif, system-ui, sans-serif;
+
+  --color-ink: #17201c;      /* headings and main text */
+  --color-muted: #666d68;    /* body text */
+  --color-paper: #ffffff;    /* page background */
+  --color-bone: #f3f4f1;     /* soft section / card background */
+  --color-line: #e4e6e1;     /* borders */
+  --color-forest: #1f2d27;   /* dark sections, primary buttons */
+  --color-clay: #c4552f;     /* accent */
+}
+
+/* ---- Base styles -------------------------------------------------------- */
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-white font-sans text-muted antialiased; }
+  h1, h2, h3, h4 { @apply font-heading font-semibold tracking-tight text-ink; }
+  button, [role="button"], summary { cursor: pointer; }   /* every button shows the pointer */
+  ::selection { background: var(--color-clay); color: #fff; }
+}
+
+/* ---- Quantity inputs: hide the browser spinners (Preline +/- buttons are used) ---- */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+input[type="number"] { -moz-appearance: textfield; }
+
+/* ---- Swiper: .swiper has auto side margins, which collapses it to 0 width inside grid/flex parents. Force full width. ---- */
+.swiper { width: 100%; }
+
+/* ---- Swiper: continuous, linear marquees (text strip + reviews) ---- */
+.js-marquee .swiper-wrapper { transition-timing-function: linear !important; }
+
+/* ---- Product gallery thumbnails: small, dimmed until active ---- */
+.js-thumbs { max-width: 22rem; }
+.js-thumbs .swiper-slide { opacity: .5; cursor: pointer; transition: opacity .3s; }
+.js-thumbs .swiper-slide-thumb-active { opacity: 1; }
+.js-thumbs .swiper-slide-thumb-active img { outline: 2px solid var(--color-forest); outline-offset: 2px; }

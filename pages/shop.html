@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop &ndash; Vesper</title>
+  <meta name="description" content="Vesper is a modern clothing store for natural fabrics, easy tailoring and everyday pieces designed in Dhaka.">
+  <meta property="og:title" content="Shop &ndash; Vesper">
+  <meta property="og:description" content="Vesper is a modern clothing store for natural fabrics, easy tailoring and everyday pieces designed in Dhaka.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1f2d27">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="../assets/css/output.css">
+</head>
+<body>
+
+  <!-- Header: ONE navbar for every screen size. Links collapse under the logo on mobile. -->
+  <header class="sticky top-0 z-50 border-b border-line bg-white/90 backdrop-blur-xl">
+    <nav class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-y-2 px-4 py-3 sm:px-6 lg:flex-nowrap lg:px-8">
+      <!-- Logo -->
+      <a href="../index.html" class="font-heading text-2xl font-bold tracking-tight text-ink lg:order-1">vesper<span class="text-clay">.</span></a>
+      <!-- Actions: search, account, bag, mobile menu toggle -->
+      <div class="flex items-center gap-1.5 lg:order-3">
+        <button type="button" data-hs-overlay="#search-modal" aria-label="Search" class="flex size-10 items-center justify-center rounded-lg text-ink transition hover:bg-bone"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+        <a href="account.html" aria-label="Account" class="hidden size-10 items-center justify-center rounded-lg text-ink transition hover:bg-bone sm:flex"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></a>
+        <button type="button" data-hs-overlay="#cart-drawer" class="flex items-center gap-2 rounded-lg bg-forest py-2.5 ps-4 pe-2.5 text-sm text-white transition hover:bg-clay">Bag <span class="flex size-5 items-center justify-center rounded bg-white text-xs text-forest">2</span></button>
+        <button type="button" class="hs-collapse-toggle flex size-10 items-center justify-center rounded-lg bg-bone text-ink lg:hidden" data-hs-collapse="#nav-menu" aria-controls="nav-menu" aria-label="Toggle navigation">
+          <svg class="size-5 hs-collapse-open:hidden" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="hidden size-5 hs-collapse-open:block" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <!-- Links: collapsed on mobile, inline and centred on desktop -->
+      <div id="nav-menu" class="hs-collapse hidden w-full grow basis-full overflow-hidden transition-all duration-300 lg:order-2 lg:block lg:basis-auto">
+        <ul class="flex flex-col gap-1 border-t border-line pt-3 lg:flex-row lg:items-center lg:justify-center lg:border-0 lg:pt-0"><li><a href="../index.html" class="block rounded-lg px-4 py-2.5 text-sm text-ink transition hover:bg-bone ">Home</a></li><li><a href="shop.html" class="block rounded-lg px-4 py-2.5 text-sm text-ink transition hover:bg-bone bg-bone font-medium">Shop</a></li><li><a href="lookbook.html" class="block rounded-lg px-4 py-2.5 text-sm text-ink transition hover:bg-bone ">Lookbook</a></li><li><a href="story.html" class="block rounded-lg px-4 py-2.5 text-sm text-ink transition hover:bg-bone ">Story</a></li><li><a href="journal.html" class="block rounded-lg px-4 py-2.5 text-sm text-ink transition hover:bg-bone ">Journal</a></li><li><a href="contact.html" class="block rounded-lg px-4 py-2.5 text-sm text-ink transition hover:bg-bone ">Contact</a></li></ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Page header -->
+    <section class="px-4 pt-6 sm:px-6 sm:pt-8 lg:px-8">
+      <div class="relative isolate mx-auto max-w-7xl overflow-hidden rounded-lg sm:rounded-lg">
+        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&crop=entropy&w=1800&h=640&q=80" alt="" class="absolute inset-0 -z-10 size-full object-cover">
+        <div class="absolute inset-0 -z-10 bg-linear-to-t from-forest/85 via-forest/40 to-forest/20"></div>
+        <div class="flex min-h-72 flex-col justify-end p-6 sm:min-h-96 sm:p-12">
+          <p class="mb-4 inline-flex w-fit rounded-lg bg-white/15 px-4 py-2 text-xs uppercase tracking-widest text-white backdrop-blur">Home / Shop</p>
+          <h1 class="text-4xl text-white sm:text-6xl lg:text-7xl">Shop all</h1>
+        </div>
+      </div>
+    </section>
+    <!-- Product listing -->
+    <section class="py-10 md:py-14"><div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <!-- Toolbar: one slim row (no sticky bars, so products get the whole screen) -->
+      <div class="mb-8 flex flex-wrap items-center justify-between gap-3 border-b border-line pb-4">
+        <div class="flex items-center gap-4"><button type="button" data-hs-overlay="#filter-drawer" class="inline-flex items-center justify-center gap-2 rounded-lg px-7 py-4 text-sm font-medium transition border border-ink/20 py-2.5 text-ink hover:border-ink hover:bg-ink hover:text-white"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg> Filters</button><p class="text-sm">12 of 48 products</p></div>
+        <select aria-label="Sort" class="rounded-lg border border-line bg-white px-4 py-2.5 text-sm text-ink focus:border-forest focus:outline-none"><option>Sort: Featured</option><option>Price: low to high</option><option>Price: high to low</option><option>Newest</option></select>
+      </div>
+      <!-- Product grid -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-10 lg:gap-x-6">
+        <article class="group">
+          <div class="relative overflow-hidden rounded-lg bg-bone">
+            <a href="product.html"><img src="https://images.unsplash.com/photo-1721182421063-19a6c711b719?auto=format&fit=crop&crop=entropy&w=640&h=800&q=80" alt="Scarlet slip dress" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"></a>
+            <span class="absolute start-3 top-3 rounded-lg bg-clay px-3 py-1 text-[11px] font-medium uppercase tracking-widest text-white">New</span>
+            <button type="button" aria-label="Add to wishlist" class="absolute end-3 top-3 flex size-9 items-center justify-center rounded-lg bg-paper text-ink transition hover:bg-clay hover:text-white"><svg class="size-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></button>
+            <button type="button" class="absolute inset-x-4 bottom-4 translate-y-3 rounded-lg bg-paper py-3 text-sm font-medium text-ink opacity-0 transition duration-300 hover:bg-forest hover:text-white group-hover:translate-y-0 group-hover:opacity-100">Quick add +</button>
+          </div>
+          <div class="mt-4 flex items-start justify-between gap-3">
+            <div><a href="product.html" class="font-heading text-lg font-semibold text-ink transition hover:text-clay">Scarlet slip dress</a><p class="mt-0.5 text-xs uppercase tracking-widest text-muted">Women</p></div>
+            <p class="shrink-0 text-sm font-medium text-ink">$149</p>
+          </div>
+          <div class="mt-3 flex gap-1.5"><span class="size-3.5 rounded-full border border-black/10" style="background:#b3402a"></span><span class="size-3.5 rounded-full border border-black/10" style="background:#17201c"></span><span class="size-3.5 rounded-full border border-black/10" style="background:#e9e1d3"></span></div>
+        </article>
+        <article class="group">
+          <div class="relative overflow-hidden rounded-lg bg-bone">
+            <a href="product.html"><img src="https://images.unsplash.com/photo-1724709972210-4beb408de580?auto=format&fit=crop&crop=entropy&w=640&h=800&q=80" alt="Belted trench coat" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"></a>
+            
+            <button type="button" aria-label="Add to wishlist" class="absolute end-3 top-3 flex size-9 items-center justify-center rounded-lg bg-paper text-ink transition hover:bg-clay hover:text-white"><svg class="size-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></button>
+            <button type="button" class="absolute inset-x-4 bottom-4 translate-y-3 rounded-lg bg-paper py-3 text-sm font-medium text-ink opacity-0 transition duration-300 hover:bg-forest hover:text-white group-hover:translate-y-0 group-hover:opacity-100">Quick add +</button>
+          </div>
+          <div class="mt-4 flex items-start justify-between gap-3">
+            <div><a href="product.html" class="font-heading text-lg font-semibold text-ink transition hover:text-clay">Belted trench coat</a><p class="mt-0.5 text-xs uppercase tracking-widest text-muted">Women</p></div>
+            <p class="shrink-0 text-sm font-medium text-ink">$259</p>
+          </div>
+          <div class="mt-3 flex gap-1.5"><span class="size-3.5 rounded-full border border-black/10" style="background:#c9b49a"></span><span class="size-3.5 rounded-full border border-black/10" style="background:#17201c"></span></div>
+        </article>
+        <article class="group">
+          <div class="relative overflow-hidden rounded-lg bg-bone">
+            <a href="product.html"><img src="https://images.unsplash.com/photo-1543270122-2b8544b8a4de?auto=format&fit=crop&crop=entropy&w=640&h=800&q=80" alt="Camel wool coat" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"></a>
+            
+            <button type="button" aria-label="Add to wishlist" class="absolute end-3 top-3 flex size-9 items-center justify-center rounded-lg bg-paper text-ink transition hover:bg-clay hover:text-white"><svg class="size-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></button>
+            <button type="button" class="absolute inset-x-4 bottom-4 translate-y-3 rounded-lg bg-paper py-3 text-sm font-medium text-ink opacity-0 transition duration-300 hover:bg-forest hover:text-white group-hover:translate-y-0 group-hover:opacity-100">Quick add +</button>
+          </div>
+          <div class="mt-4 flex items-start justify-between gap-3">
+            <div><a href="product.html" class="font-heading text-lg font-semibold text-ink transition hover:text-clay">Camel wool coat</a><p class="mt-0.5 text-xs uppercase tracking-widest text-muted">Outerwear</p></div>
+            <p class="shrink-0 text-sm font-medium text-ink">$289</p>
+          </div>
+          <div class="mt-3 flex gap-1.5"><span class="size-3.5 rounded-full border border-black/10" style="background:#b98b5e"></span><span class="size-3.5 rounded-full border border-black/10" style="background:#3b4a3f"></span></div>
+        </article>
+        <article class="group">
+          <div class="relative overflow-hidden rounded-lg bg-bone">
+            <a href="product.html"><img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&crop=left&w=640&h=800&q=80" alt="Ribbed knit top" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"></a>
+            <span class="absolute start-3 top-3 rounded-lg bg-clay px-3 py-1 text-[11px] font-medium uppercase tracking-widest text-white">Hot</span>
+            <button type="button" aria-label="Add to wishlist" class="absolute end-3 top-3 flex size-9 items-center justify-center rounded-lg bg-paper text-ink transition hover:bg-clay hover:text-white"><svg class="size-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></button>
+            <button type="button" class="absolute inset-x-4 bottom-4 translate-y-3 rounded-lg bg-paper py-3 text-sm font-medium text-ink opacity-0 transition duration-300 hover:bg-forest hover:text-white group-hover:translate-y-0 group-hover:opacity-100">Quick add +</button>
+          </div>
+          <div class="mt-4 flex items-start justify-between gap-3">
+            <div><a href="product.html" class="font-heading text-lg font-semibold text-ink transition hover:text-clay">Ribbed knit top</a><p class="mt-0.5 text-xs uppercase tracking-widest text-muted">Women</p></div>
+            <p class="shrink-0 text-sm font-medium text-ink">$79</p>
+          </div>
+          <div class="mt-3 flex gap-1.5"><span class="size-3.5 rounded-full border border-black/10" style="background:#e9e1d3"></span><span class="size-3.5 rounded-full border border-black/10" style="background:#8a6244"></span><span class="size-3.5 rounded-full border border-black/10" style="background:#17201c"></span></div>
+        </article>
+        <article class="group">
+          <div class="relative overflow-hidden rounded-lg bg-bone">
+            <a href="product.html"><img src="https://images.unsplash.com/photo-1520823591453-587fd10f9ae4?auto=format&fit=crop&crop=entropy&w=640&h=800&q=80" alt="Washed cotton tee" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"></a>
+            
+            <button type="button" aria-label="Add to wishlist" class="absolute end-3 top-3 flex size-9 items-center justify-center rounded-lg bg-paper text-ink transition hover:bg-clay hover:text-white"><svg class="size-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></button>
+            <button type="button" class="absolute inset-x-4 bottom-4 translate-y-3 rounded-lg bg-paper py-3 text-sm font-medium text-ink opacity-0 transition duration-300 hover:bg-forest hover:text-white group-hover:translate-y-0 group-hover:opacity-100">Quick add +</button>
+          </div>
+          <div class="mt-4 flex items-start justify-between gap-3">
+            <div><a href="product.html" class="font-heading text-lg font-semibold text-ink transition hover:text-clay">Washed cotton tee</a><p class="mt-0.5 text-xs uppercase tracking-widest text-muted">Men</p></div>
+            <p class="shrink-0 text-sm font-medium text-ink">$45</p>
+          </div>
+          <div class="mt-3 flex gap-1.5"><span class="size-3.5 rounded-full border border-black/10" style="background:#f4f4f2"></span><span class="size-3.5 rounded-full border border-black/10" style="background:#17201c"></span><span class="size-3.5 rounded-full border border-black/10" style="background:#6d7f72"></span></div>
+        </article>
+        <article class="group">
+          <div class="relative overflow-hidden rounded-lg bg-bone">
+            <a href="product.html"><img src="https://images.unsplash.com/photo-1614247521228-d4184c975eff?auto=format&fit=crop&crop=entropy&w=640&h=800&q=80" alt="Oxford shirt" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"></a>
+            
+            <button type="button" aria-label="Add to wishlist" class="absolute end-3 top-3 flex size-9 items-center justify-center rounded-lg bg-paper text-ink transition hover:bg-clay hover:text-white"><svg class="size-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></button>
+            <button type="button" class="absolute inset-x-4 bottom-4 translate-y-3 rounded-lg bg-paper py-3 text-sm font-medium text-ink opacity-0 transition duration-300 hover:bg-forest hover:text-white group-hover:translate-y-0 group-hover:opacity-100">Quick add +</button>
+          </div>
+          <div class="mt-4 flex items-start justify-between gap-3">
+            <div><a href="product.html" class="font-heading text-lg font-semibold text-ink transition hover:text-clay">Oxford shirt</a><p class="mt-0.5 text-xs uppercase tracking-widest text-muted">Men</p></div>
+            <p class="shrink-0 text-sm font-medium text-ink"><span class="me-1.5 text-xs text-muted line-through">$110</span>$89</p>
+          </div>
+          <div class="mt-3 flex gap-1.5"><span class="size-3.5 rounded-full border border-black/10" style="background:#f4f4f2"></span><span class="size-3.5 rounded-full border border-black/10" style="background:#9db4c9"></span></div>
+        </article>
+        <article class="group">
+          <div class="relative overflow-hidden rounded-lg bg-bone">
+            <a href="product.html"><img src="https://images.unsplash.com/photo-1760497925596-a6462350c583?auto=format&fit=crop&crop=entropy&w=640&h=800&q=80" alt="Chore jacket" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"></a>
+            <span class="absolute start-3 top-3 rounded-lg bg-clay px-3 py-1 text-[11px] font-medium uppercase tracking-widest text-white">New</span>
+            <button type="button" aria-label="Add to wishlist" class="absolute end-3 top-3 flex size-9 items-center justify-center rounded-lg bg-paper text-ink transition hover:bg-clay hover:text-white"><svg class="size-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></button>
+            <button type="button" class="absolute inset-x-4 bottom-4 translate-y-3 rounded-lg bg-paper py-3 text-sm font-medium text-ink opacity-0 transition duration-300 hover:bg-forest hover:text-white group-hover:translate-y-0 group-hover:opacity-100">Quick add +</button>
+          </div>
+          <div class="mt-4 flex items-start justify-between gap-3">
+            <div><a href="product.html" class="font-heading text-lg font-semibold text-ink transition hover:text-clay">Chore jacket</a><p class="mt-0.5 text-xs uppercase tracking-widest text-muted">Outerwear</p></div>
+            <p class="shrink-0 text-sm font-medium text-ink">$169</p>
+          </div>
+          <div class="mt-3 flex gap-1.5"><span class="size-3.5 rounded-full border border-black/10" style="background:#6b4a32"></span><span class="size-3.5 rounded-full border border-black/10" style="background:#17201c"></span></div>
+        </article>
+        <article class="group">
+          <div class="relative overflow-hidden rounded-lg bg-bone">
+            <a href="product.html"><img src="https://images.unsplash.com/photo-1622429081783-afff14ae39c1?auto=format&fit=crop&crop=entropy&w=640&h=800&q=80" alt="Striped crew tee" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"></a>
+            
+            <button type="button" aria-label="Add to wishlist" class="absolute end-3 top-3 flex size-9 items-center justify-center rounded-lg bg-paper text-ink transition hover:bg-clay hover:text-white"><svg class="size-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></button>
+            <button type="button" class="absolute inset-x-4 bottom-4 translate-y-3 rounded-lg bg-paper py-3 text-sm font-medium text-ink opacity-0 transition duration-300 hover:bg-forest hover:text-white group-hover:translate-y-0 group-hover:opacity-100">Quick add +</button>
+          </div>
+          <div class="mt-4 flex items-start justify-between gap-3">
+            <div><a href="product.html" class="font-heading text-lg font-semibold text-ink transition hover:text-clay">Striped crew tee</a><p class="mt-0.5 text-xs uppercase tracking-widest text-muted">Men</p></div>
+            <p class="shrink-0 text-sm font-medium text-ink">$52</p>
+          </div>
+          <div class="mt-3 flex gap-1.5"><span class="size-3.5 rounded-full border border-black/10" style="background:#2d4a6b"></span><span class="size-3.5 rounded-full border border-black/10" style="background:#f4f4f2"></span></div>
+        </article>
+        <article class="group">
+          <div class="relative overflow-hidden rounded-lg bg-bone">
+            <a href="product.html"><img src="https://images.unsplash.com/photo-1762417421173-6a9766a5b41d?auto=format&fit=crop&crop=entropy&w=640&h=800&q=80" alt="Tailored blazer" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"></a>
+            
+            <button type="button" aria-label="Add to wishlist" class="absolute end-3 top-3 flex size-9 items-center justify-center rounded-lg bg-paper text-ink transition hover:bg-clay hover:text-white"><svg class="size-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></button>
+            <button type="button" class="absolute inset-x-4 bottom-4 translate-y-3 rounded-lg bg-paper py-3 text-sm font-medium text-ink opacity-0 transition duration-300 hover:bg-forest hover:text-white group-hover:translate-y-0 group-hover:opacity-100">Quick add +</button>
+          </div>
+          <div class="mt-4 flex items-start justify-between gap-3">
+            <div><a href="product.html" class="font-heading text-lg font-semibold text-ink transition hover:text-clay">Tailored blazer</a><p class="mt-0.5 text-xs uppercase tracking-widest text-muted">Men</p></div>
+            <p class="shrink-0 text-sm font-medium text-ink"><span class="me-1.5 text-xs text-muted line-through">$239</span>$199</p>
+          </div>
+          <div class="mt-3 flex gap-1.5"><span class="size-3.5 rounded-full border border-black/10" style="background:#17201c"></span><span class="size-3.5 rounded-full border border-black/10" style="background:#8a8f84"></span></div>
+        </article>
+        <article class="group">
+          <div class="relative overflow-hidden rounded-lg bg-bone">
+            <a href="product.html"><img src="https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?auto=format&fit=crop&crop=entropy&w=640&h=800&q=80" alt="Linen overshirt" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"></a>
+            
+            <button type="button" aria-label="Add to wishlist" class="absolute end-3 top-3 flex size-9 items-center justify-center rounded-lg bg-paper text-ink transition hover:bg-clay hover:text-white"><svg class="size-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></button>
+            <button type="button" class="absolute inset-x-4 bottom-4 translate-y-3 rounded-lg bg-paper py-3 text-sm font-medium text-ink opacity-0 transition duration-300 hover:bg-forest hover:text-white group-hover:translate-y-0 group-hover:opacity-100">Quick add +</button>
+          </div>
+          <div class="mt-4 flex items-start justify-between gap-3">
+            <div><a href="product.html" class="font-heading text-lg font-semibold text-ink transition hover:text-clay">Linen overshirt</a><p class="mt-0.5 text-xs uppercase tracking-widest text-muted">Men</p></div>
+            <p class="shrink-0 text-sm font-medium text-ink"><span class="me-1.5 text-xs text-muted line-through">$149</span>$129</p>
+          </div>
+          <div class="mt-3 flex gap-1.5"><span class="size-3.5 rounded-full border border-black/10" style="background:#d8cdb9"></span><span class="size-3.5 rounded-full border border-black/10" style="background:#6d7f72"></span><span class="size-3.5 rounded-full border border-black/10" style="background:#17201c"></span></div>
+        </article>
+        <article class="group">
+          <div class="relative overflow-hidden rounded-lg bg-bone">
+            <a href="product.html"><img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&crop=right&w=640&h=800&q=80" alt="Cashmere cardigan" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"></a>
+            
+            <button type="button" aria-label="Add to wishlist" class="absolute end-3 top-3 flex size-9 items-center justify-center rounded-lg bg-paper text-ink transition hover:bg-clay hover:text-white"><svg class="size-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></button>
+            <button type="button" class="absolute inset-x-4 bottom-4 translate-y-3 rounded-lg bg-paper py-3 text-sm font-medium text-ink opacity-0 transition duration-300 hover:bg-forest hover:text-white group-hover:translate-y-0 group-hover:opacity-100">Quick add +</button>
+          </div>
+          <div class="mt-4 flex items-start justify-between gap-3">
+            <div><a href="product.html" class="font-heading text-lg font-semibold text-ink transition hover:text-clay">Cashmere cardigan</a><p class="mt-0.5 text-xs uppercase tracking-widest text-muted">Women</p></div>
+            <p class="shrink-0 text-sm font-medium text-ink">$149</p>
+          </div>
+          <div class="mt-3 flex gap-1.5"><span class="size-3.5 rounded-full border border-black/10" style="background:#c9b49a"></span><span class="size-3.5 rounded-full border border-black/10" style="background:#e9e1d3"></span></div>
+        </article>
+        <article class="group">
+          <div class="relative overflow-hidden rounded-lg bg-bone">
+            <a href="product.html"><img src="https://images.unsplash.com/photo-1759630752910-c4f9f628cf88?auto=format&fit=crop&crop=bottom&w=640&h=800&q=80" alt="Wide-leg trousers" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105"></a>
+            
+            <button type="button" aria-label="Add to wishlist" class="absolute end-3 top-3 flex size-9 items-center justify-center rounded-lg bg-paper text-ink transition hover:bg-clay hover:text-white"><svg class="size-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></button>
+            <button type="button" class="absolute inset-x-4 bottom-4 translate-y-3 rounded-lg bg-paper py-3 text-sm font-medium text-ink opacity-0 transition duration-300 hover:bg-forest hover:text-white group-hover:translate-y-0 group-hover:opacity-100">Quick add +</button>
+          </div>
+          <div class="mt-4 flex items-start justify-between gap-3">
+            <div><a href="product.html" class="font-heading text-lg font-semibold text-ink transition hover:text-clay">Wide-leg trousers</a><p class="mt-0.5 text-xs uppercase tracking-widest text-muted">Women</p></div>
+            <p class="shrink-0 text-sm font-medium text-ink">$119</p>
+          </div>
+          <div class="mt-3 flex gap-1.5"><span class="size-3.5 rounded-full border border-black/10" style="background:#17201c"></span><span class="size-3.5 rounded-full border border-black/10" style="background:#d8cdb9"></span></div>
+        </article></div>
+      <div class="mt-16 text-center"><button type="button" class="inline-flex items-center justify-center gap-2 rounded-lg px-7 py-4 text-sm font-medium transition border border-ink/20 text-ink hover:border-ink hover:bg-ink hover:text-white">Load more products</button></div>
+    </div></section>
+
+    <!-- Filter drawer (opens from the left) -->
+    <div id="filter-drawer" class="hs-overlay hs-overlay-open:translate-x-0 hidden fixed start-0 top-0 z-[90] h-full w-full max-w-sm -translate-x-full transform bg-white shadow-2xl transition-all duration-300" role="dialog" tabindex="-1">
+      <div class="flex h-full flex-col">
+        <div class="flex items-center justify-between border-b border-line p-6"><h3 class="text-xl">Filters</h3><button type="button" data-hs-overlay="#filter-drawer" aria-label="Close filters" class="flex size-10 items-center justify-center rounded-lg bg-bone text-ink transition hover:bg-clay hover:text-white"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+        <div class="hs-accordion-group flex-1 overflow-y-auto px-6">
+          
+          <div class="hs-accordion active border-b border-line py-5" id="f1"><button type="button" class="hs-accordion-toggle flex w-full items-center justify-between font-heading text-lg font-semibold text-ink" aria-expanded="true" aria-controls="fc1">Category<svg class="size-4 transition hs-accordion-active:rotate-180" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div id="fc1" class="hs-accordion-content  w-full overflow-hidden transition-[height] duration-300" role="region"><div class="pt-4"><ul class="space-y-3 text-sm"><li><label class="flex cursor-pointer items-center gap-3"><input type="checkbox" class="size-4 rounded border-line text-forest focus:ring-0">Women</label></li><li><label class="flex cursor-pointer items-center gap-3"><input type="checkbox" class="size-4 rounded border-line text-forest focus:ring-0">Men</label></li><li><label class="flex cursor-pointer items-center gap-3"><input type="checkbox" class="size-4 rounded border-line text-forest focus:ring-0">Outerwear</label></li><li><label class="flex cursor-pointer items-center gap-3"><input type="checkbox" class="size-4 rounded border-line text-forest focus:ring-0">Knitwear</label></li><li><label class="flex cursor-pointer items-center gap-3"><input type="checkbox" class="size-4 rounded border-line text-forest focus:ring-0">Accessories</label></li></ul></div></div></div>
+          <div class="hs-accordion active border-b border-line py-5" id="f2"><button type="button" class="hs-accordion-toggle flex w-full items-center justify-between font-heading text-lg font-semibold text-ink" aria-expanded="true" aria-controls="fc2">Size<svg class="size-4 transition hs-accordion-active:rotate-180" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div id="fc2" class="hs-accordion-content  w-full overflow-hidden transition-[height] duration-300" role="region"><div class="pt-4"><div class="flex flex-wrap gap-2"><label class="cursor-pointer"><input type="checkbox" class="peer sr-only"><span class="flex h-10 min-w-10 items-center justify-center rounded-lg border border-line px-3 text-sm text-ink peer-checked:border-forest peer-checked:bg-forest peer-checked:text-white">XS</span></label><label class="cursor-pointer"><input type="checkbox" class="peer sr-only"><span class="flex h-10 min-w-10 items-center justify-center rounded-lg border border-line px-3 text-sm text-ink peer-checked:border-forest peer-checked:bg-forest peer-checked:text-white">S</span></label><label class="cursor-pointer"><input type="checkbox" class="peer sr-only"><span class="flex h-10 min-w-10 items-center justify-center rounded-lg border border-line px-3 text-sm text-ink peer-checked:border-forest peer-checked:bg-forest peer-checked:text-white">M</span></label><label class="cursor-pointer"><input type="checkbox" class="peer sr-only"><span class="flex h-10 min-w-10 items-center justify-center rounded-lg border border-line px-3 text-sm text-ink peer-checked:border-forest peer-checked:bg-forest peer-checked:text-white">L</span></label><label class="cursor-pointer"><input type="checkbox" class="peer sr-only"><span class="flex h-10 min-w-10 items-center justify-center rounded-lg border border-line px-3 text-sm text-ink peer-checked:border-forest peer-checked:bg-forest peer-checked:text-white">XL</span></label></div></div></div></div>
+          <div class="hs-accordion  border-b border-line py-5" id="f3"><button type="button" class="hs-accordion-toggle flex w-full items-center justify-between font-heading text-lg font-semibold text-ink" aria-expanded="false" aria-controls="fc3">Colour<svg class="size-4 transition hs-accordion-active:rotate-180" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div id="fc3" class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300" role="region"><div class="pt-4"><div class="flex gap-3"><label class="cursor-pointer"><input type="checkbox" class="peer sr-only"><span class="block size-8 rounded-full border border-black/10 ring-offset-2 peer-checked:ring-2 peer-checked:ring-forest" style="background:#f4f4f2"></span></label><label class="cursor-pointer"><input type="checkbox" class="peer sr-only"><span class="block size-8 rounded-full border border-black/10 ring-offset-2 peer-checked:ring-2 peer-checked:ring-forest" style="background:#17201c"></span></label><label class="cursor-pointer"><input type="checkbox" class="peer sr-only"><span class="block size-8 rounded-full border border-black/10 ring-offset-2 peer-checked:ring-2 peer-checked:ring-forest" style="background:#8a6244"></span></label><label class="cursor-pointer"><input type="checkbox" class="peer sr-only"><span class="block size-8 rounded-full border border-black/10 ring-offset-2 peer-checked:ring-2 peer-checked:ring-forest" style="background:#6d7f72"></span></label><label class="cursor-pointer"><input type="checkbox" class="peer sr-only"><span class="block size-8 rounded-full border border-black/10 ring-offset-2 peer-checked:ring-2 peer-checked:ring-forest" style="background:#9db4c9"></span></label></div></div></div></div>
+          
+          <div class="hs-accordion  border-b border-line py-5" id="f4"><button type="button" class="hs-accordion-toggle flex w-full items-center justify-between font-heading text-lg font-semibold text-ink" aria-expanded="false" aria-controls="fc4">Price<svg class="size-4 transition hs-accordion-active:rotate-180" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div id="fc4" class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300" role="region"><div class="pt-4"><div class="flex items-center gap-3"><input type="number" placeholder="Min" class="w-full rounded-lg border border-line bg-white px-5 py-4 text-sm text-ink placeholder:text-muted/70 focus:border-forest focus:outline-none"><span>&ndash;</span><input type="number" placeholder="Max" class="w-full rounded-lg border border-line bg-white px-5 py-4 text-sm text-ink placeholder:text-muted/70 focus:border-forest focus:outline-none"></div></div></div></div>
+        </div>
+        <div class="flex gap-3 border-t border-line p-6"><button type="button" class="inline-flex items-center justify-center gap-2 rounded-lg px-7 py-4 text-sm font-medium transition border border-ink/20 text-ink hover:border-ink hover:bg-ink hover:text-white flex-1">Clear all</button><button type="button" data-hs-overlay="#filter-drawer" class="inline-flex items-center justify-center gap-2 rounded-lg px-7 py-4 text-sm font-medium transition bg-forest text-white hover:bg-clay flex-1">Show results</button></div>
+      </div>
+    </div>
+    
+    <!-- Newsletter -->
+    <section class="px-4 sm:px-6 lg:px-8"><div class="relative isolate mx-auto max-w-7xl overflow-hidden rounded-lg bg-clay sm:rounded-md">
+      <img src="https://images.unsplash.com/photo-1721182421063-19a6c711b719?auto=format&fit=crop&crop=entropy&w=1200&h=700&q=80" alt="" class="absolute inset-y-0 end-0 -z-10 hidden h-full w-1/2 object-cover md:block [mask-image:linear-gradient(to_right,transparent,black_35%)]">
+      <div class="max-w-xl p-8 sm:p-14">
+        <h2 class="text-4xl text-white sm:text-5xl">Get 10% off your first order.</h2>
+        <p class="mt-4 text-white/85">Join the Vesper list for early access to drops and members-only offers.</p>
+        <div class="mt-8 flex max-w-md flex-col gap-2 rounded-lg bg-paper p-2 sm:flex-row sm:rounded-lg">
+          <input type="email" placeholder="Your email address" class="w-full bg-transparent px-5 py-3 text-sm text-ink placeholder:text-muted/70 focus:outline-none">
+          <button type="button" class="rounded-lg bg-forest px-7 py-3.5 text-sm font-medium text-white transition hover:bg-ink">Subscribe</button>
+        </div>
+      </div></div></section>
+
+  </main>
+
+  <!-- Footer: newsletter, link columns, wordmark, credit -->
+  <footer class="mt-24 overflow-hidden rounded-t-lg bg-forest text-white sm:rounded-t-xl">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-16 md:pt-24">
+      <div class="grid gap-12 lg:grid-cols-12">
+        <!-- Newsletter -->
+        <div class="lg:col-span-5"><h2 class="max-w-md text-4xl leading-tight text-white sm:text-5xl">Let&rsquo;s stay in touch.</h2>
+          <div class="mt-8 flex max-w-md flex-col gap-2 rounded-lg bg-white/10 p-2 sm:flex-row sm:rounded-lg">
+            <input type="email" placeholder="Your email address" class="w-full bg-transparent px-5 py-3 text-sm text-white placeholder:text-white/50 focus:outline-none">
+            <button type="button" class="rounded-lg bg-clay px-7 py-3.5 text-sm font-medium text-white transition hover:bg-white hover:text-forest">Subscribe</button>
+          </div></div>
+        <!-- Link columns -->
+        <div class="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-7 lg:pl-12">
+          <div><h4 class="text-sm uppercase tracking-widest text-white/50">Shop</h4><ul class="mt-5 space-y-3 text-sm"><li><a href="shop.html" class="text-white/85 transition hover:text-clay">All products</a></li><li><a href="lookbook.html" class="text-white/85 transition hover:text-clay">Lookbook</a></li><li><a href="shop.html" class="text-white/85 transition hover:text-clay">New arrivals</a></li><li><a href="shop.html" class="text-white/85 transition hover:text-clay">Gift cards</a></li></ul></div>
+          <div><h4 class="text-sm uppercase tracking-widest text-white/50">Help</h4><ul class="mt-5 space-y-3 text-sm"><li><a href="faq.html" class="text-white/85 transition hover:text-clay">FAQs</a></li><li><a href="cart.html" class="text-white/85 transition hover:text-clay">Cart</a></li><li><a href="checkout.html" class="text-white/85 transition hover:text-clay">Checkout</a></li><li><a href="account.html" class="text-white/85 transition hover:text-clay">Account</a></li></ul></div>
+          <div><h4 class="text-sm uppercase tracking-widest text-white/50">Company</h4><ul class="mt-5 space-y-3 text-sm"><li><a href="story.html" class="text-white/85 transition hover:text-clay">Story</a></li><li><a href="journal.html" class="text-white/85 transition hover:text-clay">Journal</a></li><li><a href="contact.html" class="text-white/85 transition hover:text-clay">Contact</a></li><li><a href="https://www.instagram.com/" class="text-white/85 transition hover:text-clay">Instagram</a></li></ul></div>
+        </div>
+      </div>
+      <!-- Giant wordmark -->
+      <p class="mt-16 select-none text-center font-heading text-[26vw] font-bold leading-[0.8] tracking-tighter text-white/[0.06] sm:text-[22vw]">vesper</p>
+      <!-- Bottom bar: copyright, legal links, credit -->
+      <div class="flex flex-col items-center justify-between gap-4 border-t border-white/10 py-8 text-center text-sm text-white/60 lg:flex-row lg:text-start">
+        <p>&copy; 2026 Vesper. All rights reserved.</p>
+        <p><a href="privacy-policy.html" class="hover:text-white">Privacy policy</a> &nbsp;|&nbsp; <a href="terms-and-conditions.html" class="hover:text-white">Terms &amp; conditions</a></p>
+        <p class="text-xs uppercase tracking-widest">Design and developed by <a href="#" target="_blank" rel="noopener" class="ms-1 inline-block rounded-lg bg-clay px-3 py-1.5 font-semibold text-white transition hover:bg-white hover:text-forest">WT GENIOUS</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-screen search -->
+  <div id="search-modal" class="hs-overlay hs-overlay-open:opacity-100 hidden fixed inset-0 z-[90] size-full overflow-y-auto bg-paper opacity-0 transition-opacity duration-300" role="dialog" tabindex="-1">
+    <div class="mx-auto flex min-h-full max-w-5xl flex-col px-4 py-5 sm:px-6">
+      <div class="flex items-center justify-between"><a href="../index.html" class="font-heading text-2xl font-bold text-ink">vesper<span class="text-clay">.</span></a>
+        <button type="button" data-hs-overlay="#search-modal" aria-label="Close search" class="flex size-11 items-center justify-center rounded-lg bg-bone text-ink transition hover:bg-clay hover:text-white"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+      <div class="mt-14 sm:mt-24">
+        <div class="flex items-center gap-4 rounded-lg border-2 border-ink bg-white px-6 py-4"><svg class="size-7 shrink-0 text-ink" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="site-search" type="text" aria-label="Search" placeholder="Search for dresses, shirts, coats" class="w-full bg-transparent font-heading text-xl text-ink placeholder:text-muted/60 focus:outline-none sm:text-3xl"></div>
+        <div class="mt-8 flex flex-wrap items-center gap-2 text-sm"><span class="me-2 text-xs uppercase tracking-widest">Popular</span>
+          <a href="shop.html" class="rounded-lg border border-line px-4 py-2 text-ink transition hover:bg-ink hover:text-white">Linen</a>
+          <a href="shop.html" class="rounded-lg border border-line px-4 py-2 text-ink transition hover:bg-ink hover:text-white">Trench</a>
+          <a href="shop.html" class="rounded-lg border border-line px-4 py-2 text-ink transition hover:bg-ink hover:text-white">Knitwear</a>
+          <a href="shop.html" class="rounded-lg border border-line px-4 py-2 text-ink transition hover:bg-ink hover:text-white">Denim</a></div>
+      </div>
+      <div class="mt-16 pb-10"><h3 class="mb-6 text-xl">Trending now</h3><div class="grid grid-cols-2 gap-4 md:grid-cols-4"><a href="product.html" class="group block"><div class="overflow-hidden rounded-lg bg-bone"><img src="https://images.unsplash.com/photo-1721182421063-19a6c711b719?auto=format&fit=crop&crop=entropy&w=400&h=500&q=80" alt="Scarlet slip dress" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-500 group-hover:scale-105"></div><p class="mt-3 font-heading font-semibold text-ink group-hover:text-clay">Scarlet slip dress</p><p class="text-sm">$149</p></a><a href="product.html" class="group block"><div class="overflow-hidden rounded-lg bg-bone"><img src="https://images.unsplash.com/photo-1724709972210-4beb408de580?auto=format&fit=crop&crop=entropy&w=400&h=500&q=80" alt="Belted trench coat" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-500 group-hover:scale-105"></div><p class="mt-3 font-heading font-semibold text-ink group-hover:text-clay">Belted trench coat</p><p class="text-sm">$259</p></a><a href="product.html" class="group block"><div class="overflow-hidden rounded-lg bg-bone"><img src="https://images.unsplash.com/photo-1543270122-2b8544b8a4de?auto=format&fit=crop&crop=entropy&w=400&h=500&q=80" alt="Camel wool coat" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-500 group-hover:scale-105"></div><p class="mt-3 font-heading font-semibold text-ink group-hover:text-clay">Camel wool coat</p><p class="text-sm">$289</p></a><a href="product.html" class="group block"><div class="overflow-hidden rounded-lg bg-bone"><img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&crop=left&w=400&h=500&q=80" alt="Ribbed knit top" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-500 group-hover:scale-105"></div><p class="mt-3 font-heading font-semibold text-ink group-hover:text-clay">Ribbed knit top</p><p class="text-sm">$79</p></a></div></div>
+    </div>
+  </div>
+
+  <!-- Bag drawer (dummy items) -->
+  <div id="cart-drawer" class="hs-overlay hs-overlay-open:translate-x-0 hidden fixed end-0 top-0 z-[90] h-full w-full max-w-md translate-x-full transform rounded-s-lg bg-paper shadow-2xl transition-all duration-300" role="dialog" tabindex="-1">
+    <div class="flex h-full flex-col">
+      <div class="flex items-center justify-between p-6"><h3 class="text-xl">Your bag (2)</h3>
+        <button type="button" data-hs-overlay="#cart-drawer" aria-label="Close bag" class="flex size-10 items-center justify-center rounded-lg bg-bone text-ink transition hover:bg-clay hover:text-white"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+      <div class="mx-6 rounded-lg bg-bone p-4 text-sm"><p>You&rsquo;re <span class="font-medium text-ink">$0</span> away from free shipping.</p><div class="mt-3 h-1.5 rounded-lg bg-white"><div class="h-full w-full rounded-lg bg-clay"></div></div></div>
+      <ul class="flex-1 space-y-6 overflow-y-auto p-6"><li class="flex gap-4"><img src="https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?auto=format&fit=crop&crop=entropy&w=200&h=250&q=80" alt="Linen overshirt" class="h-24 w-20 rounded-lg bg-bone object-cover"><div class="flex-1"><p class="font-heading font-semibold text-ink">Linen overshirt</p><p class="mt-1 text-sm">Qty 1 &middot; M</p><p class="mt-2 text-sm font-medium text-ink">$129</p></div><button type="button" class="self-start text-xs uppercase tracking-widest hover:text-clay">Remove</button></li><li class="flex gap-4"><img src="https://images.unsplash.com/photo-1721182421063-19a6c711b719?auto=format&fit=crop&crop=entropy&w=200&h=250&q=80" alt="Scarlet slip dress" class="h-24 w-20 rounded-lg bg-bone object-cover"><div class="flex-1"><p class="font-heading font-semibold text-ink">Scarlet slip dress</p><p class="mt-1 text-sm">Qty 1 &middot; M</p><p class="mt-2 text-sm font-medium text-ink">$149</p></div><button type="button" class="self-start text-xs uppercase tracking-widest hover:text-clay">Remove</button></li></ul>
+      <div class="p-6"><p class="mb-5 flex justify-between text-ink"><span>Subtotal</span><span class="font-medium">$278</span></p>
+        <a href="cart.html" class="inline-flex items-center justify-center gap-2 rounded-lg px-7 py-4 text-sm font-medium transition border border-ink/20 text-ink hover:border-ink hover:bg-ink hover:text-white w-full">View bag</a><a href="checkout.html" class="inline-flex items-center justify-center gap-2 rounded-lg px-7 py-4 text-sm font-medium transition bg-forest text-white hover:bg-clay mt-3 w-full">Checkout</a></div>
+    </div>
+  </div>
+
+  <script src="../assets/js/swiper-bundle.min.js"></script>
+  <script src="../assets/js/preline.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
